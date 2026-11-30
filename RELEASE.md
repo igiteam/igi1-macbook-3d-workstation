@@ -1,13 +1,13 @@
 # IGI Team – Game Remake Projects
 
 <div align="center">
-<table>
+<table width="100%">
   <tr>
-    <td><sub>readme_html.zip</sub></td>
-    <td><sub>repo.zip</sub></td>
-    <td><sub>iso.zip</sub></td>
-    <td><sub>£18.95/5tb/m</sub></td>
-    <td><sub>£30/domain/y</sub></td>
+    <td align="center"><sub><code>readme_html.zip</code></sub></td>
+    <td align="center"><sub><code>repo.zip</code></sub></td>
+    <td align="center"><sub><code>iso.zip</code></sub></td>
+    <td align="center"><sub><strong>£18.95/5tb/m</strong></sub></td>
+    <td align="center"><sub><strong>£30/domain/y</strong></sub></td>
   </tr>
 </table>
 </div>
