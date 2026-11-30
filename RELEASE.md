@@ -4,7 +4,6 @@
   <code>readme_html.zip</code> &nbsp;|&nbsp; <code>repo.zip</code> &nbsp;|&nbsp; <code>iso.zip</code> &nbsp;|&nbsp; <strong>£18.95/5tb/m</strong> &nbsp;|&nbsp; <strong>£30/domain/y</strong>
 </div>
 
-| :---: | :---: | :---: | :---: | :---: |
 | GitHub | WebAssembly | Releases | README | TreeGit | GitImages | GitVideos |
 |---|---|---|---|---|---|---|
 | [igi1-macbook-3d-workstation](https://github.com/igiteam/igi1-macbook-3d-workstation) | [Play](https://igiteam.github.io/igi1-macbook-3d-workstation/) | [Download](https://github.com/igiteam/igi1-macbook-3d-workstation/releases) | [igi1-macbook-3d-workstation](https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Figi1-macbook-3d-workstation%2Fblob%2Fmain%2FREADME.md) | [Tree](https://treegit.macosxjs.com/?url=https://github.com/igiteam/igi1-macbook-3d-workstation) | [Images](https://gitimages.macosxjs.com/?url=https://github.com/igiteam/igi1-macbook-3d-workstation) | [Videos](https://gitvideos.macosxjs.com/?url=https://github.com/igiteam/igi1-macbook-3d-workstation) |
