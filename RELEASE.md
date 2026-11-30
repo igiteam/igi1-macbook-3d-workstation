@@ -1,6 +1,16 @@
 # IGI Team – Game Remake Projects
 
-readme_html.zip repo.zip iso.zip £18.95/5tb/m £30/domain/y
+<div align="center">
+<table>
+  <tr>
+    <td><sub>readme_html.zip</sub></td>
+    <td><sub>repo.zip</sub></td>
+    <td><sub>iso.zip</sub></td>
+    <td><sub>£18.95/5tb/m</sub></td>
+    <td><sub>£30/domain/y</sub></td>
+  </tr>
+</table>
+</div>
 
 | GitHub | WebAssembly | Releases | README | TreeGit | GitImages | GitVideos |
 |---|---|---|---|---|---|---|
