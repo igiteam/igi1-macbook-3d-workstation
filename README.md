@@ -406,7 +406,7 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2FCarter54git%2FGreate
 - `medal-of-honor-vanguard-wii-ww2-combat-road-to-berlin`
 - `tactical-intervention-rainbow-six-1998`
 - `doom3-e3-alpha-rtcw`
-- `far-cry-2004-wii-aliens-vs-predator-2`
+- `far-cry-2004-aliens-vs-predator-2`
   
 ## Block 14
 - `mafia-2001`
