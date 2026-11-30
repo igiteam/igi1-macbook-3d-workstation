@@ -62,7 +62,7 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fenter-the-
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fhalo-ce-123%2Fblob%2Fmain%2FREADME.md
 
 ## Virtual Cop 2 - Tokyo Zombie
-https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fvirtua-cop-2-tokyo-zombie%2Fblob%2Fmain%2FREADME.md
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fvirtua-cop-2-tokyo-zombie-arcade%2Fblob%2Fmain%2FREADME.md
 
 ## Call of Duty 3 - Call Of Duty 2003, Call Of Duty UO, Call Of Duty 2, Big Red One, Finest Hour
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fcall-of-duty-3-2006%2Fblob%2Fmain%2FREADME.md
@@ -112,8 +112,8 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fmax-payne-
 ## Bloodrayne - Underworld Trilogy 
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fbloodrayne-underworld-trilogy%2Fblob%2Fmain%2FREADME.md
 
-## Far Cry 2004
-https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Ffar-cry-2004%2Fblob%2Fmain%2FREADME.md
+## Far Cry 2004 Wii
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Ffar-cry-2004-wii%2Fblob%2Fmain%2FREADME.md
 
 ## Call of Duty 2 - Hour of Victory Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fcod2-hour-of-victory%2Fblob%2Fmain%2FREADME.md
@@ -136,8 +136,8 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Ffar-cry-20
 ## Call of Duty 2003 - Brothers in Arms Wii Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fcod2003-brothers-in-arms-wii%2Fblob%2Fmain%2FREADME.md
 
-## Marines Modern Urban Combat Wii - Swat3 Remake
-https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fmarines-modern-urban-combat-wii-swat3%2Fblob%2Fmain%2FREADME.md
+## Marines Modern Urban Combat Wii - Swat3 DX Twin Arcade Remake
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fmarines-modern-urban-combat-wii-swat3-dx-twin-arcade%2Fblob%2Fmain%2FREADME.md
 
 ## Mafia 2001
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fmafia-2001%2Fblob%2Fmaster%2FREADME.md
@@ -220,6 +220,23 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fmen-in-bla
 ## Heroes of Might and Magic Quest For the Dragon Bone Staff PSX - Colosseum Road To Freedom PSX Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fheroes-of-mm-quest-for-the-dragon-bone-staff-psx-colosseum-road-to-freedom-psx%2Fblob%2FHEAD%2FREADME.md
 
+## Heroes of Might and Magic Quest For the Dragon Bone Staff PSX - Colosseum Road To Freedom PSX Remake
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fheroes-of-mm-quest-for-the-dragon-bone-staff-psx-colosseum-road-to-freedom-psx%2Fblob%2FHEAD%2FREADME.md
+
+## Boiling Point Road to Hell 2005
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fboiling-point-road-to-hell-2005%2Fblob%2FHEAD%2FREADME.md
+
+## Peter Jackson's King Kong 2005
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fpeter-jacksons-king-kong-2005%2Fblob%2FHEAD%2FREADME.md
+
+## Trespasser 1998
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Ftrespasser-1998%2Fblob%2FHEAD%2FREADME.md
+
+## Quake3 Arena 1999
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fquake3-arena-1999%2Fblob%2FHEAD%2FREADME.md
+
+## Spider-Man 2000 PSX
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fspider-man-2000-psx%2Fblob%2FHEAD%2FREADME.md
 
 ---
 
@@ -363,7 +380,7 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2FCarter54git%2FGreate
 
 ## Block 9
 - `r6-vegas-ghost-recon-2001`
-- `virtua-cop-2-tokyo-zombie`
+- `virtua-cop-2-tokyo-zombie-arcade`
 - `gta-iii-they-live`
 - `indiana-jones-emperors-tomb-indiana-jones-infernal-machine`
 
@@ -380,16 +397,16 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2FCarter54git%2FGreate
 - `max-payne-2001`
 
 ## Block 12
-- `far-cry-2004`
+- `far-cry-2004-wii`
 - `ghost-recon-advanced-warfighter-2006-deadly-dozen-2001`
 - `silent-hill-shattered-memories-wii-alone-in-the-dark-the-new-nightmare`
-- `marines-modern-urban-combat-wii-swat3`
+- `marines-modern-urban-combat-wii-swat3-dx-twin-arcade`
 
 ## Block 13
 - `medal-of-honor-vanguard-wii-ww2-combat-road-to-berlin`
 - `tactical-intervention-rainbow-six-1998`
 - `doom3-e3-alpha-rtcw`
-- `far-cry-2004-aliens-vs-predator-2`
+- `far-cry-2004-wii-aliens-vs-predator-2`
   
 ## Block 14
 - `mafia-2001`
@@ -415,7 +432,14 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2FCarter54git%2FGreate
 - `grand-prix-legends-battle-gear-2-psx`
 - `fahrenheit-psx-spider-man-2-psx`
 
+## Block 18
+- `boiling-point-road-to-hell-2005`
+- `peter-jacksons-king-kong-2005`
+- `trespasser-1998`
+- `quake3-arena-1999`
 
+## Block 19
+- `spider-man-2000-psx`
 
 ### Reference Images: Sony MDR-V6
 
