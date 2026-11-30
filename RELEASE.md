@@ -1,6 +1,6 @@
 # IGI Team – Game Remake Projects
-| :---: | :---: | :---: | :---: | :---: |
 | `readme_html.zip` | `repo.zip` | `game.iso` | **£18.95/5tb/m** | **£30/domain/y** |
+| :---: | :---: | :---: | :---: | :---: |
 | GitHub | WebAssembly | Releases | README | TreeGit | GitImages | GitVideos |
 |---|---|---|---|---|---|---|
 | [igi1-macbook-3d-workstation](https://github.com/igiteam/igi1-macbook-3d-workstation) | [Play](https://igiteam.github.io/igi1-macbook-3d-workstation/) | [Download](https://github.com/igiteam/igi1-macbook-3d-workstation/releases) | [igi1-macbook-3d-workstation](https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Figi1-macbook-3d-workstation%2Fblob%2Fmain%2FREADME.md) | [Tree](https://treegit.macosxjs.com/?url=https://github.com/igiteam/igi1-macbook-3d-workstation) | [Images](https://gitimages.macosxjs.com/?url=https://github.com/igiteam/igi1-macbook-3d-workstation) | [Videos](https://gitvideos.macosxjs.com/?url=https://github.com/igiteam/igi1-macbook-3d-workstation) |
