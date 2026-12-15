@@ -235,7 +235,7 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fquake3-are
 ## Spider-Man 2000 PSX
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fspider-man-2000-psx%2Fblob%2FHEAD%2FREADME.md
 
-## Heroes of Might and Magic Quest For the Dragon Bone Staff PSX - Colosseum Road To Freedom PSX Remake
+## Crazy Taxi - Taxi Movie PSX Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fcrazy-taxi-taxi-movie-psx%2Fblob%2FHEAD%2FREADME.md
 
 ## Kane and Lynch Dead Men - Spec-Ops Covert Assault Stealth Patrol PSX Remake
