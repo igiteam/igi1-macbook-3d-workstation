@@ -220,9 +220,6 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fmen-in-bla
 ## Heroes of Might and Magic Quest For the Dragon Bone Staff PSX - Colosseum Road To Freedom PSX Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fheroes-of-mm-quest-for-the-dragon-bone-staff-psx-colosseum-road-to-freedom-psx%2Fblob%2FHEAD%2FREADME.md
 
-## Heroes of Might and Magic Quest For the Dragon Bone Staff PSX - Colosseum Road To Freedom PSX Remake
-https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fheroes-of-mm-quest-for-the-dragon-bone-staff-psx-colosseum-road-to-freedom-psx%2Fblob%2FHEAD%2FREADME.md
-
 ## Boiling Point Road to Hell 2005
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fboiling-point-road-to-hell-2005%2Fblob%2FHEAD%2FREADME.md
 
@@ -237,6 +234,16 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fquake3-are
 
 ## Spider-Man 2000 PSX
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fspider-man-2000-psx%2Fblob%2FHEAD%2FREADME.md
+
+## Heroes of Might and Magic Quest For the Dragon Bone Staff PSX - Colosseum Road To Freedom PSX Remake
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fcrazy-taxi-taxi-movie-psx%2Fblob%2FHEAD%2FREADME.md
+
+## Kane and Lynch Dead Men - Spec-Ops Covert Assault Stealth Patrol PSX Remake
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fkane-and-lynch-dead-men-spec-ops-covert-assault-stealth-patrol%2Fblob%2FHEAD%2FREADME.md
+
+## Turok 2008
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fturok-2008%2Fblob%2FHEAD%2FREADME.md
+
 
 ---
 
@@ -440,6 +447,9 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2FCarter54git%2FGreate
 
 ## Block 19
 - `spider-man-2000-psx`
+- `crazy-taxi-taxi-movie-psx`
+- `kane-and-lynch-dead-men-spec-ops-covert-assault-stealth-patrol`
+- `turok-2008`
 
 ### Reference Images: Sony MDR-V6
 
