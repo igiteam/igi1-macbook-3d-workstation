@@ -223,7 +223,7 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fheroes-of-
 ## Bodycount - Ghost Recon Wii Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fbodycount-ghost-recon-wii%2Fblob%2FHEAD%2FREADME.md
 
-## Morrowind - Diablo 1 Remake
+## Morrowind - Diablo 1997 Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fmorrowind-diablo-1997%2Fblob%2FHEAD%2FREADME.md
 
 ## Boiling Point Road to Hell 2005
