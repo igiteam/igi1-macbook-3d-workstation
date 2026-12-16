@@ -220,9 +220,9 @@
 
 66. **red-faction-red-faction-2 (Red Faction → Red Faction II):** Bringing Red Faction II's nanotech super-soldier campaign into the original 2001 Geo-Mod engine—restoring the full terrain-deformation destruction that the 2002 sequel largely dialed back.
 
-67. **spider-man-the-movie-spider-man-trilogy (Spider-Man: The Movie → Spider-Man Trilogy):** Preserving Treyarch's 2002–2007 movie trilogy games across the workstation.
+67. **spider-man-the-movie-spider-man-trilogy (Spider-Man: The Movie → Spider-Man Trilogy):** Treyarch's 2002–2007 Spider-Man The Movie trilogy games rebuilt in the first game's engine.
 
-68. **spider-man-2000-psx (Spider-Man 2000 PSX):** Preserving Neversoft's beloved 2000 PS1/PC classic across the workstation.
+68. **spider-man-2000-psx (Spider-Man 2000 PSX):** Preserving Neversoft's beloved 2000 PS1/PC classic.
 
 69. **indiana-jones-emperors-tomb-indiana-jones-infernal-machine (Indiana Jones and the Emperor's Tomb → Indiana Jones and the Infernal Machine):** Upgrading LucasArts' 1999 tank-controlled Cold War adventure into The Collective's 2003 brawler-and-whip-swinging engine.
 
