@@ -85,3 +85,165 @@
 | [Turok 2008](https://www.google.com/search?q=https://github.com/igiteam/turok-2008) | [Play](https://www.google.com/search?q=https://igiteam.github.io/turok-2008/) | [Download](https://www.google.com/search?q=https://github.com/igiteam/turok-2008/releases) | [turok-2008](https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fturok-2008%2Fblob%2FHEAD%2FREADME.md) | [Tree](https://www.google.com/search?q=https://treegit.macosxjs.com/%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Figiteam%252Fturok-2008) | [Images](https://www.google.com/search?q=https://gitimages.macosxjs.com/%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Figiteam%252Fturok-2008) | [Videos](https://www.google.com/search?q=https://gitvideos.macosxjs.com/%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Figiteam%252Fturok-2008) |
 | [007 From Russia with Love - Brothers in Arms Hells Highway Remake](https://github.com/igiteam/007-from-russia-with-love-brothers-in-arms-hells-highway) | [Play](https://igiteam.github.io/007-from-russia-with-love-brothers-in-arms-hells-highway/) | [Download](https://github.com/igiteam/007-from-russia-with-love-brothers-in-arms-hells-highway/releases) | [007-from-russia-with-love-brothers-in-arms-hells-highway](https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2F007-from-russia-with-love-brothers-in-arms-hells-highway%2Fblob%2FHEAD%2FREADME.md) | [Tree](https://treegit.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2F007-from-russia-with-love-brothers-in-arms-hells-highway) | [Images](https://gitimages.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2F007-from-russia-with-love-brothers-in-arms-hells-highway) | [Videos](https://gitvideos.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2F007-from-russia-with-love-brothers-in-arms-hells-highway) |
 | [Tony Hawk Pro Skater 2 - Dave Mirra Freestyle BMX Remake](https://github.com/igiteam/thps2-dave-mirra-freestyle-bmx) | [Play](https://igiteam.github.io/thps2-dave-mirra-freestyle-bmx/) | [Download](https://github.com/igiteam/thps2-dave-mirra-freestyle-bmx/releases) | [thps2-dave-mirra-freestyle-bmx](https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fthps2-dave-mirra-freestyle-bmx%2Fblob%2FHEAD%2FREADME.md) | [Tree](https://treegit.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fthps2-dave-mirra-freestyle-bmx) | [Images](https://gitimages.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fthps2-dave-mirra-freestyle-bmx) | [Videos](https://gitvideos.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fthps2-dave-mirra-freestyle-bmx) |
+
+# igiteam — 80 Cross-Engine Remakes & Preservation Catalog
+
+1. **openofpcwc-projectigi (Operation Flashpoint → Project IGI):** This is the flagship for a reason. Project IGI always felt like a stealth infiltration game trapped inside an engine that wanted massive outdoor ballistics and realistic draw distances—and Operation Flashpoint was built from the ground up for huge open-world terrain, bullet drop, and unforgiving tactical pacing. Putting Jones's infiltration maps into OFP's sandbox makes total sense.
+
+2. **postal2-half-dude-the-thing (Postal 2 → The Thing):** Unreal Engine 2's Postal 2 has that bizarrely tactile, systemic interactivity—NPC reactions, fire propagation, inventory physics, and dark humor—which turns into something genuinely unsettling when you drop The Thing's Antarctic paranoia, trust/fear mechanics, and flamethrower combat into it.
+
+3. **fear-dmmm-nosferatu-wrath-of-malachi (F.E.A.R. / Dark Messiah → Nosferatu: Wrath of Malachi):** Nosferatu was already ahead of its time with randomized Gothic castle layouts and permadeath rescue timers, even if the original Lithtech Talon combat felt stiff. Rebuilding it with F.E.A.R.'s aggressive AI and lighting—or Dark Messiah's visceral first-person melee and physics—directly fixes the exact thing holding the 2003 game back.
+
+4. **thief-dark-project-prince-of-persia-3d (Thief: The Dark Project → Prince of Persia 3D):** Prince of Persia 3D (1999) had great Arabian Nights architecture and atmosphere, crippled by notoriously clunky controls and camera angles. Dropping it into Thief's Dark Engine turns it into a tense, shadow-and-sound stealth-platformer with rope arrows and vertical traversal.
+
+5. **halo-ce-duke-nukem-3d (Halo: Combat Evolved → Duke Nukem 3D):** Rebuilding Duke 3D's sprawling, interactive urban levels—L.A. Meltdown, strip clubs, alien spaceships—inside Halo CE's sandbox with Warthogs, Covenant-style AI encounters, and regenerating shields gives Duke's classic level design huge scale.
+
+6. **arx-fatalis-vampire-the-masquerade-redemption (Arx Fatalis → Vampire: The Masquerade – Redemption):** Redemption had a great gothic story spanning medieval Prague to modern-day cities, held back by click-heavy party combat. Rebuilding it in Arx Fatalis's tactile, immersive-sim dungeon engine—with rune-casting, physical torches, and tight first-person atmosphere—is a natural fit.
+
+7. **deus-ex-invisible-war-deus-ex-2000 (Deus Ex: Invisible War → Deus Ex 2000):** Taking the original 2000 classic into Invisible War's Unreal 2 / Flesh engine gives JC Denton dynamic real-time shadows, ragdoll physics, and denser lighting while keeping the original's sprawling levels and skill depth.
+
+8. **sniper-elite-wii-spec-ops-ii-green-berets-1999 (Sniper Elite Wii → Spec Ops II: Green Berets):** Spec Ops II (1999) had ambitious squad-tactics ideas buried under brutal early-3D jank. Pairing it with Sniper Elite Wii's ballistics and Wiimote IR aiming—tested right on your Big Sur + IR bar setup—turns a rough late-'90s tactical shooter into something genuinely playable.
+
+9. **gtaiv-the-getaway-psx (Grand Theft Auto IV → The Getaway PSX):** The Getaway (originally developed for PS1 before shifting to PS2) was all about gritty, HUD-less London streets and realistic driving. Bringing that concept into GTA IV's RAGE/Euphoria engine gives London the heavy vehicle physics and cinematic gunplay it was aiming for.
+
+10. **stalker-oblivion-lost (S.T.A.L.K.E.R.: Oblivion Lost):** Preserving and building around leaked/early-2000s milestone builds—capturing a very specific window of PC 3D history that never officially shipped in that form.
+
+11. **duke-nukem-forever-2001 (Duke Nukem Forever 2001):** Preserving and building around the 2001 Duke Nukem Forever trailer era—capturing a very specific window of PC 3D history that never officially shipped in that form.
+
+12. **doom3-e3-alpha-rtcw (Doom 3 E3 Alpha → Return to Castle Wolfenstein):** Preserving and building around the Doom 3 E3 alpha alongside Return to Castle Wolfenstein—capturing a very specific window of PC 3D history that never officially shipped in that form.
+
+13. **enter-the-matrix-blade-trilogy (Enter the Matrix → Blade Trilogy):** Enter the Matrix (2003) already nailed martial arts combos, wall-running, and bullet-time gun-fu. Swapping Niobe and Ghost for Daywalker swordplay, stakes, and vampire-club firefights across all three Blade films is a seamless mechanical transplant.
+
+14. **oni-the-fifth-element (Oni → The Fifth Element):** The 1998 Fifth Element PS1/PC game was infamously clunky, whereas Bungie's Oni (2001) had slick anime-styled hand-to-hand combat and futuristic brutalist interiors. Putting Korben Dallas and Leeloo into Oni's combat engine finally gives the movie the action game it deserved.
+
+15. **r6-vegas-kill-switch-2004 (Rainbow Six: Vegas → Kill.Switch):** Kill.Switch (2003/2004) invented the modern blind-fire cover system before Gears of War or Rainbow Six: Vegas popularized it. Rebuilding Kill.Switch's industrial corridors inside Vegas's Unreal Engine 3 tactical cover framework brings that mechanic full circle.
+
+16. **soldier-of-fortune-2000-syphon-filter-psx (Soldier of Fortune → Syphon Filter PSX):** Syphon Filter's globetrotting espionage, taser-flamethrower chaos, and bio-weapon conspiracy translated into Soldier of Fortune's Quake II GHOUL engine—complete with locational damage and gritty early-2000s PC shooter speed.
+
+17. **die-hard-nakatomi-plaza-die-hard-trilogy (Die Hard: Nakatomi Plaza → Die Hard Trilogy):** Nakatomi Plaza (2002) ran on Lithtech Talon as a pure first-person Nakatomi tower crawler, whereas Die Hard Trilogy (1996) spanned the first three movies across different gameplay styles. Merging the full trilogy into a cohesive Lithtech FPS connects Nakatomi Tower, Dulles Airport, and New York City into one continuous campaign.
+
+18. **hitman-codename-47-mission-impossible-psx (Hitman: Codename 47 → Mission: Impossible PSX):** The 1998 N64/PSX Mission: Impossible had great disguise, face-maker, and gadget infiltration ideas held back by stiff controls. Rebuilding it in Codename 47's Glacier engine gives Ethan Hunt's embassy and CIA break-ins proper social stealth and ragdoll physics.
+
+19. **morrowind-diablo-1997 (Morrowind → Diablo 1997):** Taking Tristram's descending 16-level cathedral, catacombs, caves, and hell—plus Griswold's shop and Deckard Cain—into Morrowind's first-person Creation/Gamebryo precursor transforms the classic isometric clicker into an atmospheric, torch-lit dungeon crawl.
+
+20. **midtown-madness-3-redriver-driv3r (Midtown Madness 3 → Driv3r):** Driv3r (2004) had iconic Miami, Nice, and Istanbul city layouts weighed down by notoriously buggy on-foot sections and twitchy physics. Moving Tanner's chases into Midtown Madness 3's arcade-tuned driving engine puts the focus purely on high-speed getaway physics and city traffic chaos.
+
+21. **far-cry-2004-aliens-vs-predator-2 (Far Cry 2004 → Aliens vs. Predator 2):** Moving Monolith's three-campaign sci-fi horror classic out of Lithtech Talon and into Crytek's original CryEngine gives LV-1201's jungle research outposts, Xenomorph wall-crawling, and Predator thermal vision massive outdoor foliage and dynamic lighting.
+
+22. **the-conduit-wii-area51-2005 (The Conduit Wii → Area 51 2005):** Midway's 2005 Area 51 already had gritty subterranean conspiracy vibes, mutagenic powers, and David Duchovny voiceover—pairing it with High Voltage's Wii shooter The Conduit adds All-Seeing Eye scanner mechanics and full IR pointer aiming on your Big Sur + Wiimote setup.
+
+23. **serious-sam-first-encounter-starship-troopers-2005 (Serious Sam: The First Encounter → Starship Troopers 2005):** The 2005 Starship Troopers tie-in had the right idea—hundreds of Arachnid bugs swarming Marauder squads—but struggled with performance and engine jank. Rebuilding it on Croteam's Serious Engine, built specifically to render massive open arenas packed with rushing enemies, solves its biggest technical hurdle.
+
+24. **terminator-war-of-the-machines-terminator-future-shock (Terminator 3: War of the Machines → Terminator: Future Shock):** Bethesda's 1995 Future Shock was a groundbreaking early full-3D mouselook shooter with drivable vehicles in ruined post-Judgment Day Los Angeles. Bringing it forward into War of the Machines's 2003 engine keeps the bleak Skynet atmosphere while upgrading the draw distance, vehicles, and firefight scale.
+
+25. **ghost-recon-advanced-warfighter-2006-deadly-dozen-2001 (GRAW 2006 PC → Deadly Dozen 2001):** Deadly Dozen was a cult WWII squad-tactics shooter with great stealth/sabotage missions held back by rough early-2000s presentation. Dropping its 12-man commando roster into Ghost Recon Advanced Warfighter's tactical command framework elevates the squad ordering and firefight tension.
+
+26. **silent-hill-shattered-memories-wii-alone-in-the-dark-the-new-nightmare (Silent Hill: Shattered Memories Wii → Alone in the Dark: The New Nightmare):** Translating The New Nightmare's Shadow Island mansion and flashlight-driven creature encounters into Shattered Memories's over-the-shoulder Wii flashlight and motion-control exploration modernizes a classic fixed-camera survival horror game.
+
+27. **kane-and-lynch-dead-men-spec-ops-covert-assault-stealth-patrol (Kane & Lynch: Dead Men → Spec Ops: Covert Assault / Stealth Patrol PSX):** Taking the budget PS1 Spec Ops stealth-action entries and rebuilding them inside Kane & Lynch's Glacier engine adds chaotic squad firefights, destructible cover, and gritty cinematic pacing.
+
+28. **the-darkness-psx-blood-ii (The Darkness → Blood II: The Chosen):** Blood II (1998) brought Caleb into a dark, cyber-gothic 21st-century metropolis on Monolith's LithTech engine, which clashes brilliantly with The Darkness's gritty New York mob atmosphere and demonic tentacle powers.
+
+29. **bloodrayne-underworld-trilogy (BloodRayne → Underworld Trilogy):** Terminal Reality's Infernal Engine gave BloodRayne acrobatic vampire-slaying, slow-motion gunplay, and blood-feeding—an effortless fit for Selene's leather-clad Lycan hunting across the Underworld films.
+
+30. **007-from-russia-with-love-brothers-in-arms-hells-highway (007: From Russia with Love → Brothers in Arms: Hell's Highway):** Taking Hell's Highway's squad-flanking WWII push through Operation Market Garden and rebuilding it inside EA's third-person cover-and-gadget engine creates a distinct blend of tactical positioning and classic third-person action.
+
+31. **crysis2-battle-los-angeles (Crysis 2 → Battle: Los Angeles):** The 2011 Battle: Los Angeles tie-in was a brief budget shooter, while Crysis 2 delivered full-scale alien invasion warfare in a crumbling metropolis—dropping the Marine squad defense of L.A. into CryEngine 3 gives the movie's street-to-street firefights real scale.
+
+32. **007-quantum-of-solace-psx (007: Quantum of Solace → PSX-era Bond):** Treyarch's 2008 game already bridged first-person Call of Duty 4 (IW 3.0) gunplay with Rainbow Six: Vegas-style third-person cover, making it a fascinating foundation to pair with classic PSX-era espionage structure.
+
+33. **fahrenheit-psx-spider-man-4-wii (Fahrenheit / Indigo Prophecy → Spider-Man 4 Wii):** Quantic Dream's cinematic QTE and branching-scene framework paired with the cancelled Spider-Man 4 Wii concept is easily one of the most unconventional narrative-action crossovers on the entire list.
+
+34. **boiling-point-road-to-hell-2005 (Boiling Point: Road to Hell 2005):** Deep Shadows' massive 625 km² seamless Vital Engine RPG/FPS sandbox—an uncompromising open-world milestone preserved in Block 18.
+
+35. **trespasser-1998 (Trespasser 1998):** Trespasser's ahead-of-its-time inverse-kinematics physics experiment—an uncompromising open-world and physics milestone preserved in Block 18.
+
+36. **peter-jacksons-king-kong-2005 (Peter Jackson's King Kong 2005):** Michel Ancel's HUD-less Skull Island survival immersion—an uncompromising open-world and physics milestone preserved in Block 18.
+
+37. **thps2-dave-mirra-freestyle-bmx (Tony Hawk's Pro Skater 2 → Dave Mirra Freestyle BMX):** Both dropped in 2000 and defined late-PS1/PC extreme sports, with Dave Mirra running on Z-Axis's ragdoll-heavy engine. Merging Dave Mirra's street parks, bike physics, and soundtrack vibe into THPS2's tight Neversoft combo/revert framework—or vice versa—captures that peak 2000 skatepark era.
+
+38. **crazy-taxi-taxi-movie-psx (Crazy Taxi → Taxi Movie PSX):** Luc Besson's Taxi (1998) had a French PS1/PC tie-in that begged for Sega's pure arcade drift-and-boost momentum. Dropping the white Peugeot 406 through Marseille streets using Crazy Taxi's Hitmaker physics turns a movie tie-in into an instant arcade rush.
+
+39. **grand-prix-legends-battle-gear-2-psx (Grand Prix Legends → Battle Gear 2 PSX):** Taito's Battle Gear 2 was a pure Japanese touge/street-racing arcade classic, while Papyrus's Grand Prix Legends (1998) set the gold standard for punishing, authentic 1967 F1 tire and suspension physics. Crossing arcade touge courses with hardcore sim handling is a wild contrast.
+
+40. **colin-mcrae-rally-2-mobile-rally-championship-psx (Colin McRae Rally 2.0 → Mobil 1 Rally Championship):** Mobil 1 Rally Championship (1999/2000) was famous for grueling, real-length British rally stages where your car slowly fell apart over 20-minute runs. Running those marathon stages on Colin McRae Rally 2.0's crisp handling and damage model blends the best of both late-'90s rally legends.
+
+41. **tactical-intervention-rainbow-six-1998 (Tactical Intervention → Rainbow Six 1998):** Minh Le's spiritual successor to Counter-Strike had fast Source-engine gunplay, rappelling, dogs, and highway car chases—rebuilding the original 1998 Rainbow Six embassy and Hereford missions inside that framework gives classic counter-terrorism planning modern Source responsiveness.
+
+42. **marines-modern-urban-combat-wii-swat3-dx-twin-arcade (Marines: Modern Urban Combat Wii → SWAT 3 / DX Twin Arcade):** Combining SWAT 3's LAPD CQB room-clearing rules of engagement with Wii pointer controls and twin-stick/lightgun arcade pacing fits right into your Big Sur + Wiimote IR test bench.
+
+43. **beat-down-fist-of-vegeance-psx-tekken3-psx (Beat Down: Fists of Vengeance → Tekken 3 PSX):** Beat Down (2005) was a gritty, street-level brawler with interrogation, disguise, and gang recruitment mechanics, paired here with Tekken 3's iconic late-'90s martial arts roster and arcade-fighter energy.
+
+44. **lego-racers-island-2-spyrius (LEGO Racers + LEGO Island 2 + LEGO Spyrius):** Uniting classic late-'90s/early-2000s LEGO PC worlds—brick-built kart racing, Pepper Roni's open island exploration, and the classic 1994 Spyrius space theme—into one cohesive LEGO crossover.
+
+45. **transformers-takara-transformers-the-movie-1986 (Transformers Takara PS2 → The Transformers: The Movie 1986):** Winkysoft's 2003 Japanese PS2 Transformers game had massive G1 character rosters and transformation mechanics, making it the ideal sandbox to recreate the 1986 animated movie's Autobot City battle and Unicron showdown.
+
+46. **men-in-black-alien-crisis-wii-bad-boys-2 (Men in Black: Alien Crisis Wii → Bad Boys: Miami Takedown):** Both were mid-budget third-person cover/rail shooters from licensed blockbuster franchises—bringing Bad Boys II's Miami shootouts into the Wii Wiimote rail-shooter setup turns it into a lightgun-style arcade run.
+
+47. **openjkdf2-star-wars-episode-i-ii-iii (OpenJKDF2 → Star Wars Episode I–III):** Using the native C reimplementation of the Jedi Knight: Dark Forces II engine (OpenJKDF2, with modern OpenGL, SDL2, and co-op support) to house a full prequel-trilogy lightsaber and blaster campaign is a huge technical win on macOS.
+
+48. **iortcw-mortyr-1944 (ioRTCW → Mortyr 2093–1944):** Mirage Media's 1999 time-traveling WWII shooter Mortyr had striking castle architecture and occult-sci-fi atmosphere, held back by stiff late-'90s engine limits. Rebuilding it on ioRTCW (Return to Castle Wolfenstein's open-source id Tech 3 port) gives it the exact Wolfenstein combat and pacing it was always chasing.
+
+49. **call-of-juarez-bound-in-blood-gun-warrior (Call of Juarez: Bound in Blood → Gun Warrior):** Rescuing the obscure 2006 budget Western Gun Warrior (The Rider From Nowhere) by transplanting it into Techland's Chrome Engine 4 (Bound in Blood) upgrades a rough curiosity into a sharp, high-speed duel and horseback shooter.
+
+50. **heroes-of-mm-quest-for-the-dragon-bone-staff-psx-colosseum-road-to-freedom-psx (Heroes of Might and Magic: Quest for the Dragon Bone Staff → Colosseum: Road to Freedom):** Pairing King's Bounty's PS2 remake (Quest for the Dragon Bone Staff) with Colosseum: Road to Freedom's gladiatorial arena combat creates an unexpected fantasy-strategy meets arena-fighter mashup.
+
+51. **hl2-wolfschanze1944 (Half-Life 2 → Wolfschanze 1944):** Taking the Polish budget WWII shooter Wolfschanze 1944 and rebuilding its Hitler's Wolf's Lair infiltration missions inside Valve's Source engine gives a notoriously janky 2006 shooter real physics, lighting, and gunfeel.
+
+52. **openofpcwc-hidden-and-dangerous-1999 (Operation Flashpoint: Cold War Crisis → Hidden & Dangerous 1999):** Illusion Softworks' 1999 SAS tactical classic had brilliant behind-enemy-lines mission design crippled by buggy pathfinding and controls. Dropping those four-man WWII commando raids into Operation Flashpoint's open tactical sandbox is arguably the cleanest mechanical match in the entire 80-game list.
+
+53. **openmohaa-medal-of-honor-psx (OpenMoHAA → Medal of Honor PSX):** Using OpenMoHAA (the open-source ioquake3 / F.A.K.K. SDK reimplementation of Medal of Honor: Allied Assault) to bring DreamWorks Interactive's original 1999 PlayStation classic onto PC and macOS gives Jimmy Patterson's missions native mouse-and-keyboard controls, modern OpenGL rendering, and multiplayer support.
+
+54. **half-life-decay-2001 (Half-Life: Decay 2001):** Gearbox's PS2-exclusive two-player co-op campaign—following Dr. Gina Cross and Dr. Colette Green through the Black Mesa incident—never received an official standalone PC release, making its preservation and playability on the workstation a great piece of Half-Life history.
+
+55. **mafia-2001 (Mafia: The City of Lost Heaven):** Illusion Softworks' LS3D engine was built from scratch in just three years for Lost Heaven's 1930s traffic rules, realistic ballistics, and weighty car handling—keeping the 2001 pre-release/early era of Mafia alive alongside the rest of your 2000–2002 open-world milestones.
+
+56. **virtua-cop-2-tokyo-zombie-arcade (Virtua Cop 2 → Tokyo Zombie Arcade):** Sega AM2's 1995 light-gun arcade classic—with its branching stage routes and accuracy-chain scoring—paired with Tokyo Zombie is tailor-made for testing point-and-shoot Wiimote IR aiming on the 55" VT30 plasma.
+
+57. **r6-vegas-ghost-recon-2001 (Rainbow Six: Vegas → Ghost Recon 2001):** Rebuilding Red Storm's original 2001 Eastern European woodland squad-tactics campaign inside Vegas's Unreal Engine 3 cover-and-breach framework bridges two distinct eras of Tom Clancy tactical shooters.
+
+58. **mohpa-vietnam (Medal of Honor: Pacific Assault → Vietnam):** Taking Pacific Assault's dense jungle foliage, squad medic mechanics, and Havok-era physics into a Vietnam War setting is a natural extension of EA Los Angeles's Pacific theater tech.
+
+59. **call-of-duty-3-2006 (Call of Duty 3 → CoD 2003, UO, CoD 2, Big Red One, Finest Hour):** Treyarch's 2006 entry never got an official PC port, making its preservation and unification with the early Infinity Ward and console-only campaigns (Finest Hour and Big Red One) a major gap-filler for early Call of Duty history.
+
+60. **cod2-hour-of-victory (Call of Duty 2 → Hour of Victory):** Rescuing a rough WWII shooter by transplanting Midway's Hour of Victory onto Call of Duty 2's engine.
+
+61. **cod2003-brothers-in-arms-wii (Call of Duty 2003 → Brothers in Arms: Double Time Wii):** Bringing Wii Brothers in Arms onto the 2003 id Tech 3 Call of Duty base.
+
+62. **medal-of-honor-vanguard-wii-ww2-combat-road-to-berlin (Medal of Honor: Vanguard Wii → WW2 Combat: Road to Berlin):** Upgrading Groove Games' budget Road to Berlin inside Vanguard's Wii motion/airdrop framework.
+
+63. **far-cry-2004-wii (Far Cry 2004 → Wii):** Bringing Crytek's original 2004 CryEngine tropical sandbox into the Wii motion-control test bench alongside Far Cry Vengeance-era Wiimote aiming.
+
+64. **fear-history-channel-battle-for-pacific-wii (F.E.A.R. → The History Channel: Battle for the Pacific Wii):** Taking Activision's budget Pacific theater shooter and rebuilding its island assaults inside Monolith's F.E.A.R. Lithtech Jupiter EX engine turns a stiff tie-in into an intense, bullet-time and destructible-cover firefight.
+
+65. **halo-ce-123 (Halo: Combat Evolved → Halo 1-2-3):** Consolidating the original Bungie trilogy's campaigns and sandbox feel into the Halo CE engine framework.
+
+66. **red-faction-red-faction-2 (Red Faction → Red Faction II):** Bringing Red Faction II's nanotech super-soldier campaign into the original 2001 Geo-Mod engine—restoring the full terrain-deformation destruction that the 2002 sequel largely dialed back.
+
+67. **spider-man-the-movie-spider-man-trilogy (Spider-Man: The Movie → Spider-Man Trilogy):** Preserving Treyarch's 2002–2007 movie trilogy games across the workstation.
+
+68. **spider-man-2000-psx (Spider-Man 2000 PSX):** Preserving Neversoft's beloved 2000 PS1/PC classic across the workstation.
+
+69. **indiana-jones-emperors-tomb-indiana-jones-infernal-machine (Indiana Jones and the Emperor's Tomb → Indiana Jones and the Infernal Machine):** Upgrading LucasArts' 1999 tank-controlled Cold War adventure into The Collective's 2003 brawler-and-whip-swinging engine.
+
+70. **alien-vs-predator-classic-alien-resurrection (Aliens versus Predator Classic → Alien: Resurrection PSX):** Bringing Argonaut's notoriously difficult 2000 PS1 horror shooter—which helped pioneer modern dual-analog FPS controls—into Rebellion's fast, claustrophobic AvP Classic engine.
+
+71. **tomb-raider-1996-the-mummy-psx (Tomb Raider 1996 → The Mummy PSX):** Moving Rebellion's 2000 The Mummy movie tie-in into Core Design's grid-based 1996 Tomb Raider engine turns Hamunaptra into a pure classic trap-and-platforming tomb crawl.
+
+72. **007-goldeneye-tomorrow-never-dies (GoldenEye 007 → Tomorrow Never Dies PSX):** Translating Black Ops Entertainment's 1999 third-person Tomorrow Never Dies campaign into Rare's GoldenEye first-person objective structure.
+
+73. **dfbhdts-projectigi-2 (Delta Force: Black Hawk Down – Team Sabre → Project IGI 2: Covert Strike):** Completing the Project IGI pairing from Block 1 by moving IGI 2's global espionage missions into NovaLogic's Black Hawk Down engine.
+
+74. **novalogic-delta-force-1998-2002 (NovaLogic Delta Force 1998–2002):** Essential standalone benchmark for Voxel Space outdoor draw distances on the three-Mac setup.
+
+75. **quake3-arena-1999 (Quake III Arena 1999):** Essential standalone benchmark for id Tech 3 movement and netcode on the three-Mac setup.
+
+76. **turok-2008 (Turok 2008):** Essential standalone benchmark for Unreal Engine 3 dinosaur combat on the three-Mac setup.
+
+77. **bloodrayne2-spawn-the-eternal-psx (BloodRayne 2 → Spawn: The Eternal PSX):** Sony's 1997 PS1 Spawn: The Eternal had dark alleyways, demonic bosses, and gothic comic atmosphere weighed down by notoriously stiff tank controls and awkward fighting-game transitions. Transplanting Al Simmons's chains, necroplasm, and rooftop brawls into BloodRayne 2's upgraded Infernal Engine (with fluid acrobatic melee, harpoon grappling, and ragdoll combat) gives the 1997 PS1 release the visceral dark-fantasy action it needed.
+
+78. **max-payne-2001 (Max Payne 2001):** Remedy's original 2001 MAX-FX release stands on its own in Block 11 as a core preservation piece—bullet-time shootouts, graphic-novel cutscenes, and snowstorm New York atmosphere running cleanly across your workstation alongside Mafia 2001 and Half-Life: Decay.
+
+79. **bodycount-ghost-recon-wii (Bodycount → Ghost Recon Wii):** Tom Clancy's Ghost Recon (2010, Wii) is a cooperative tactical rail shooter developed by Next Level Games, remade here in the Bodycount (2011, EGO Engine) framework for full first-person co-op gameplay with destructible cover and lean mechanics.
+
+80. **gta-iii-they-live (Grand Theft Auto III → They Live):** Turning Liberty City into John Carpenter's They Live on RenderWare is just a killer concept.
