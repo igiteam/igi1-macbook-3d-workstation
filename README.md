@@ -35,7 +35,7 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fhl2-wolfsc
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Ffear-dmmm-nosferatu-wrath-of-malachi%2Fblob%2Fmain%2FREADME.md
 
 ## 007 Goldeneye - Tomorrow Never Dies Remake
-https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2F007-goldeneye-tomorrow-never-dies%2Fblob%2Fmain%2Freadme.md
+https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2F007-goldeneye-tomorrow-never-dies%2Fblob%2Fmain%2FREADME.md
 
 ## Medal Of Honor Allied Assault - Medal Of Honor PSX Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fopenmohaa-medal-of-honor-psx%2Fblob%2Fmain%2FREADME.md
@@ -223,7 +223,7 @@ https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fheroes-of-
 ## Bodycount - Ghost Recon Wii Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fbodycount-ghost-recon-wii%2Fblob%2FHEAD%2FREADME.md
 
-## Morrowind - Diablo 1997 Remake
+## Morrowind - Diablo 1996 Remake
 https://readme.macosxjs.com/?url=https%3A%2F%2Fgithub.com%2Figiteam%2Fmorrowind-diablo-1996%2Fblob%2FHEAD%2FREADME.md
 
 ## Boiling Point Road to Hell 2005
